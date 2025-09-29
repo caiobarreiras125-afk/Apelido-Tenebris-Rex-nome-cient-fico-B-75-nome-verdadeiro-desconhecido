@@ -1,0 +1,212 @@
+<!doctype html>
+
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projeto Desconhecido (B-75) — Tenebris Rex</title>
+  <style>
+    :root{--bg:#060606;--panel:#0b0b0c;--muted:#9aa0a6;--accent:#e6e6e6;--danger:#d22b2b}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,'Noto Sans',sans-serif;background:var(--bg);color:var(--accent);-webkit-font-smoothing:antialiased}
+    main{max-width:1100px;margin:36px auto;padding:24px}
+    header{display:flex;gap:20px;align-items:center}
+    h1{margin:0;font-size:28px;letter-spacing:1px}
+    .subtitle{color:var(--muted);font-size:13px}
+    .grid{display:grid;grid-template-columns:1fr 360px;gap:20px;margin-top:18px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:18px;border-radius:10px;border:1px solid rgba(255,255,255,0.03)}
+    .notice{background:rgba(255,255,255,0.02);padding:10px;border-radius:8px;color:var(--muted);font-size:13px}
+    pre.doc{background:#050505;padding:12px;border-radius:8px;overflow:auto;font-size:14px;color:var(--muted)}
+    table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+    th,td{padding:10px;border-bottom:1px solid rgba(255,255,255,0.03);text-align:left}
+    th{color:var(--accent)}
+    .audio-list{display:flex;flex-direction:column;gap:12px}
+    .ctrls{display:flex;gap:8px;flex-wrap:wrap}
+    .btn{padding:8px 12px;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.06);cursor:pointer;color:var(--accent)}
+    footer{margin-top:26px;color:var(--muted);font-size:13px;text-align:center}
+    figure{margin:0}
+    figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+    @media(max-width:980px){.grid{grid-template-columns:1fr}.card{padding:12px}}
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <div style="display:flex;align-items:center;gap:12px"><div style="background:var(--danger);padding:6px 10px;border-radius:6px;font-weight:700;color:#fff;font-size:12px">CLASSIFICADO</div>
+        <div>
+          <h1>Projeto Desconhecido (B-75)</h1>
+          <div class="subtitle">Apelido: <strong>Tenebris Rex</strong> — Arquivo compilado de registros sonoros e incidentes</div>
+        </div>
+        </div>
+      </div>
+    </header><div class="grid">
+  <section>
+
+    <div class="card">
+      <h2 style="margin-top:0">Resumo Executivo</h2>
+      <p class="notice">Este dossiê apresenta uma compilação de registros, relatos e arquivos sonoros atribuídos à entidade catalogada como <strong>B-75 (Tenebris Rex)</strong>. Parte do material citado (filmagens das autoridades, gravações militares) está classificado e indisponível ao público. O conteúdo aqui apresentado reúne evidências coletadas de fontes abertas e arquivos pessoais para fins de investigação e ambientação.</p>
+
+      <h3 style="margin-top:16px">Classificação</h3>
+      <table>
+        <tr><th>Código</th><td>B-75</td></tr>
+        <tr><th>Apelido</th><td>Tenebris Rex</td></tr>
+        <tr><th>Estimativa de porte</th><td>~ 7 m (altura) • ~ 13 m (comprimento)</td></tr>
+        <tr><th>Status</th><td>Não Contido • Alta Periculosidade</td></tr>
+      </table>
+    </div>
+
+    <div class="card" style="margin-top:18px">
+      <h2 style="margin-top:0">Relatório do Incidente — "O Fazendeiro" (2004)</h2>
+
+      <div class="notice">Formato: relatório investigativo (texto estruturado) — também apresenta trechos estilizados no formato de dossiê/arquivo confidencial.</div>
+
+      <h4 style="margin-top:14px">Informações básicas</h4>
+      <table>
+        <tr><th>Data</th><td>2004 (mês não divulgado)</td></tr>
+        <tr><th>Local</th><td>Fazenda isolada — região florestal nos EUA (local exato classificado)</td></tr>
+        <tr><th>Vítimas</th><td>1 indivíduo humano desaparecido; 1 cão jovem desaparecido; cães residuais em choque</td></tr>
+        <tr><th>Evidências</th><td>Gravação de câmera de segurança (confiscada por agências), arma do fazendeiro com disparo confirmado</td></tr>
+      </table>
+
+      <h4 style="margin-top:14px">Resumo dos eventos (sequência registrada)</h4>
+      <ol>
+        <li>Cães experientes evitam a cerca vedando aproximação à linha arbórea.</li>
+        <li>Dois cães jovens avançam em direção à mata; um retorna em pânico, o outro some na vegetação.</li>
+        <li>O fazendeiro, armado, segue em direção à área de desaparecimento para recuperar o animal.</li>
+        <li>A câmera perde o fazendeiro de vista. Aproximadamente 1 minuto após, um único disparo é audível na gravação.</li>
+        <li>Silêncio subsequente; cães da propriedade refugiados dentro da residência e em estado intenso de pânico.</li>
+        <li>Busca na propriedade: apenas a arma do fazendeiro encontrada com marcado resíduo de disparo e gotas de sangue.</li>
+        <li>Corpo do fazendeiro e do cão desaparecido não foram localizados até o presente.</li>
+      </ol>
+
+      <h4 style="margin-top:12px">Anotações e avaliação técnica</h4>
+      <p class="doc" style="white-space:pre-wrap">Observações:
+
+O padrão comportamental dos animais (medo persistente) indica estímulo anômalo com alto impacto psicológico.
+
+A perda do corpo e a ausência de vestígios físicos (exceto arma) sugerem remoção deliberada da cena, ou comportamento predatório com capacidade de ocultação/remoção de provas.
+
+A gravação original foi colocada sob custódia de agências federais (relatos não confirmados apontam para NASA, Área 51 e Pentágono).
+
+
+Conclusão preliminar: incidente compatível com ação de entidade dotada de alto grau de furtividade e habilidade de mimetismo acústico. Recomendado protocolo de contenção hipotético e investigação por equipes com autorização de segurança nacional.
+
+</p><h4 style="margin-top:12px">Trecho estilizado (formato: Dossiê / SCP)</h4>
+      <pre class="doc">Item: B-75
+
+Classe: Anomalia Biológica de Grande Porte — Nível Crítico Status: Não Contido Descrição curta: Entidade reptiliana de porte extremo, com padrões de mimetismo acústico e múltiplos modos de ocultação. Registro primário associado ao desaparecimento de um civl(2004). Adendo: Evidências audiovisuais primárias sob custódia de agências classificadas.</pre>
+
+</div>
+
+    <div class="card" style="margin-top:18px">
+      <h2 style="margin-top:0">Registros Sonoros — Arquivo B-75</h2>
+      <p class="notice">Abaixo estão os arquivos sonoros fornecidos e catalogados pelo compilador do dossiê. Observe que <strong>apenas um</strong> dos áudios mencionados neste dossiê corresponde à gravação original da fazenda de 2004 (essa gravação está sob custódia militar e não foi disponibilizada). Os demais arquivos foram coletados em diferentes localidades (EUA e Rússia).</p>
+
+      <div class="audio-list">
+
+        <div>
+          <strong>B-75 | Primeiro Áudio (Diurno)</strong>
+          <div class="ctrls">
+            <audio controls preload="none">
+              <source src="/mnt/data/(B-75) primeiro áudio .mp3" type="audio/mpeg">
+              Seu navegador não suporta o elemento de áudio.
+            </audio>
+          </div>
+          <div style="margin-top:6px;color:var(--muted);font-size:13px">Horário estimado: pôr do sol — sons de pássaros ao fundo; presença de ruído grave não identificado. Teoria: deslocamento em modo I (camuflagem pigmentar).</div>
+        </div>
+
+        <div>
+          <strong>B-75 | Segundo Áudio (Diurno)</strong>
+          <div class="ctrls">
+            <audio controls preload="none">
+              <source src="/mnt/data/(B-75) segundo áudio .mp3" type="audio/mpeg">
+              Seu navegador não suporta o elemento de áudio.
+            </audio>
+          </div>
+          <div style="margin-top:6px;color:var(--muted);font-size:13px">Horário estimado: pôr do sol — sons de aves; sobreposição vocal semelhante a assobio metálico. Teoria: testes de imitação para confusão de fauna local.</div>
+        </div>
+
+        <div>
+          <strong>B-75 | Terceiro Áudio (Noturno)</strong>
+          <div class="ctrls">
+            <audio controls preload="none">
+              <source src="/mnt/data/(B-75) terceiro áudio .mp3" type="audio/mpeg">
+              Seu navegador não suporta o elemento de áudio.
+            </audio>
+          </div>
+          <div style="margin-top:6px;color:var(--muted);font-size:13px">Horário estimado: madrugada — choro de bebê claro e insistente. Teoria: uso de mimetismo para atrair humanos (padrão predatório documentado).</div>
+        </div>
+
+        <div>
+          <strong>B-75 | Quarto Áudio (Noturno)</strong>
+          <div class="ctrls">
+            <audio controls preload="none">
+              <source src="/mnt/data/(B-75) quarto áudio .mp3" type="audio/mpeg">
+              Seu navegador não suporta o elemento de áudio.
+            </audio>
+          </div>
+          <div style="margin-top:6px;color:var(--muted);font-size:13px">Horário estimado: noite — imitação de voz de criança/pedido de ajuda; presença de estalos próximos ao microfone. Teoria: aproximação ativa e tentativa de isolar vítima.</div>
+        </div>
+
+        <div>
+          <strong>B-75 | Quinto Áudio (Noturno)</strong>
+          <div class="ctrls">
+            <audio controls preload="none">
+              <source src="/mnt/data/(B-75) quinto áudio .mp3" type="audio/mpeg">
+              Seu navegador não suporta o elemento de áudio.
+            </audio>
+          </div>
+          <div style="margin-top:6px;color:var(--muted);font-size:13px">Horário estimado: noite — choro curto e sobreposição com som grave; possível transição entre modos de ocultação.</div>
+        </div>
+
+        <div>
+          <strong>B-75 | Sexto Áudio (Noturno)</strong>
+          <div class="ctrls">
+            <audio controls preload="none">
+              <source src="/mnt/data/(B-75) sexto áudio .mp3" type="audio/mpeg">
+              Seu navegador não suporta o elemento de áudio.
+            </audio>
+          </div>
+          <div style="margin-top:6px;color:var(--muted);font-size:13px">Horário estimado: madrugada — voz de adulto pedindo ajuda; registro finaliza com interferência abrupta. Teoria: possível contato humano interrompido por evento súbito.</div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <aside>
+    <div class="card">
+      <h3 style="margin-top:0">Resumo Rápido</h3>
+      <p style="margin:0.25rem 0">Código: <strong>B-75</strong></p>
+      <p style="margin:0.25rem 0">Apelido: <strong>Tenebris Rex</strong></p>
+      <p style="margin:0.25rem 0">Porte estimado: <strong>~7 m</strong></p>
+      <p style="margin:0.25rem 0">Modo de ocultação: <strong>3 modos (Camuflagem / Invisibilidade física / Infiltração espiritual)</strong></p>
+    </div>
+
+    <div class="card" style="margin-top:14px">
+      <h4 style="margin:0">Imagem ilustrativa (referência)</h4>
+      <figure style="margin-top:10px">
+        <img src="/mnt/data/tenebris_reference.png" alt="Ilustração referencial Tenebris Rex" style="width:100%;border-radius:8px;border:1px solid rgba(255,255,255,0.03)">
+        <figcaption>Nota: imagem retirada da internet e inserida aqui apenas por apresentar similaridades com relatos do Tenebris Rex (B-75). Não constitui registro oficial.</figcaption>
+      </figure>
+    </div>
+
+    <div class="card" style="margin-top:14px">
+      <h4 style="margin:0">Observações</h4>
+      <p class="notice">Caso do fazendeiro: material audiovisual primário foi recolhido por agências; apenas evidências secundárias e áudios descentralizados foram disponibilizados ao compilador.</p>
+    </div>
+
+  </aside>
+</div>
+
+<footer>
+  © Arquivo B-75 — Material composto para fins de investigação e ambientação. Conteúdo parcial fictício e de autoria do compilador. Qualquer correspondência com eventos reais é puramente coincidente.
+</footer>
+
+  </main>  <script>
+    // placeholder: simples melhorias de UX
+    document.querySelectorAll('audio').forEach(a=>{a.onplay = ()=>{document.querySelectorAll('audio').forEach(x=>{if(x!==a) x.pause()})}})
+  </script></body>
+</html>
